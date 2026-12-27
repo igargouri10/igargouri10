@@ -16,12 +16,7 @@ Authorized to work in the U.S. Open to relocation.
 
 ## StatsBomb lakehouse
 
-<a href="https://github.com/igargouri10/statsbomb-lakehouse"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lakehouse-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/lakehouse-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lakehouse-dark.svg">
-  <img src="assets/lakehouse-light.svg" width="100%" alt="World Cup 2022 lakehouse: bronze, silver and gold tables, then a quality gate, feeding a Tableau dashboard with a map of all 1,453 shots.">
-</picture></a>
+<a href="https://github.com/igargouri10/statsbomb-lakehouse"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lakehouse-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/lakehouse-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/lakehouse-dark.svg"><img src="assets/lakehouse-light.svg" width="100%" alt="World Cup 2022 lakehouse: bronze, silver and gold tables, then a quality gate, feeding a Tableau dashboard with a map of all 1,453 shots."></picture></a>
 
 A PySpark pipeline on Databricks for every match of the 2022 World Cup. The last task is a quality gate: it checks the goals in the event data against all 64 official scores. The gold tables feed a public Tableau dashboard.
 
@@ -32,10 +27,7 @@ A PySpark pipeline on Databricks for every match of the 2022 World Cup. The last
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/igargouri10/football-analytics-platform"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/elt-dark.svg">
-  <img src="assets/elt-light.svg" width="100%" alt="16 injected faults: baseline tests caught 7, expanded manual tests caught 16, manual plus LLM tests caught 16.">
-</picture></a>
+<a href="https://github.com/igargouri10/football-analytics-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elt-dark.svg"><img src="assets/elt-light.svg" width="100%" alt="16 injected faults: baseline tests caught 7, expanded manual tests caught 16, manual plus LLM tests caught 16."></picture></a>
 
 **ELT data-quality testing**<br>
 Can an LLM write useful data tests? I injected 16 faults into a football pipeline and compared three test suites. Published at ICSEng 2026, with Hassan Reza.
@@ -45,10 +37,7 @@ Airflow, dbt, DuckDB, Snowflake
 
 </td>
 <td width="50%" valign="top">
-<a href="https://kitchen-guide.vercel.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kitchen-guide-dark.svg">
-  <img src="assets/kitchen-guide-light.svg" width="100%" alt="Kitchen Guide home page showing a Tunisian shakshuka recipe.">
-</picture></a>
+<a href="https://kitchen-guide.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kitchen-guide-dark.svg"><img src="assets/kitchen-guide-light.svg" width="100%" alt="Kitchen Guide home page showing a Tunisian shakshuka recipe."></picture></a>
 
 **Kitchen Guide**<br>
 Plans a week of dinners and prices the shopping list at your own supermarket. A daily pipeline collects Kroger prices and quarantines the odd ones.
